@@ -1,37 +1,37 @@
-# Hi, I'm Simón 👋
+# Hola, soy Simón 👋
 
-Software developer from Colombia and **co-founder of Xolken S.A.S.**, a software company built around working with AI agents.
+Desarrollador de software en Colombia y **socio fundador de Xolken S.A.S.**, una empresa de software que trabaja de la mano con agentes de IA.
 
-I like building **tools I use every day**: fast, native, keyboard-first, and honest about what they do with your data.
+Me gusta construir **herramientas que uso todos los días**: rápidas, nativas, pensadas para el teclado y honestas con lo que hacen con tus datos.
 
-## What I'm building
+## Lo que estoy construyendo
 
-### [Smalti](https://smalti.sh) — a native macOS terminal for working with several AI agents at once
+### [Smalti](https://smalti.sh) — una terminal nativa para macOS para trabajar con varios agentes de IA a la vez
 
 <a href="https://smalti.sh"><img src="https://smalti.sh/brand/smalti-app-icon-512.png" alt="Smalti" width="72" align="left"></a>
 
-Swift + AppKit on top of [libghostty](https://github.com/ghostty-org/ghostty). Automatic tiling, each agent's state at a glance, resuming Claude Code, Codex, Antigravity and OpenCode sessions, a usage observatory, a session timeline you can search and copy from, ports and processes you can stop safely, and guards for destructive commands. Free, open source (MIT), in English and Spanish.
+Swift + AppKit sobre [libghostty](https://github.com/ghostty-org/ghostty). Tiling automático, el estado de cada agente a la vista, reanudar sesiones de Claude Code, Codex, Antigravity y OpenCode, un observatorio de consumo, un timeline de la sesión para buscar y copiar lo que hizo el agente, puertos y procesos que puedes detener con seguridad y guardas para los comandos destructivos. Gratis, de código abierto (MIT), en español e inglés.
 
-`brew install --cask simonriv/tap/smalti` · [Website](https://smalti.sh) · [Source](https://github.com/simonriv/smalti)
+`brew install --cask simonriv/tap/smalti` · [Sitio web](https://smalti.sh/es) · [Código](https://github.com/simonriv/smalti)
 
 <br clear="left">
 
-## How I like to build
+## Cómo me gusta construir
 
-- **Spec → plan → code.** Every feature starts as a written spec with acceptance criteria, then a plan of small tasks.
-- **Tests first.** TDD, contract tests shared by every adapter, mutation testing to check the tests actually bite.
-- **Hexagonal architecture.** A pure domain, ports in its own vocabulary, adapters at the edges, one composition root.
-- **Working with agents, not hiding behind them.** I design and decide; AI agents implement in small reviewed steps, with fresh reviewers between phases.
-- **Ship it for real.** Signed updates, a Homebrew tap, release pipelines, docs in two languages.
+- **Spec → plan → código.** Cada funcionalidad empieza como una spec escrita con criterios de aceptación, y luego un plan de tareas pequeñas.
+- **Primero las pruebas.** TDD, pruebas de contrato compartidas por cada adaptador y mutation testing para comprobar que las pruebas de verdad detectan errores.
+- **Arquitectura hexagonal.** Un dominio puro, puertos con su propio vocabulario, adaptadores en los bordes y un único punto de composición.
+- **Trabajar con agentes, no esconderse detrás de ellos.** Yo diseño y decido; los agentes de IA implementan en pasos pequeños y revisados, con revisores nuevos entre fases.
+- **Llevarlo a producción de verdad.** Actualizaciones firmadas, un tap de Homebrew, pipelines de release y documentación en dos idiomas.
 
-## Stack I enjoy
+## Tecnologías que disfruto
 
 Swift · AppKit · TypeScript · Next.js · Node.js · PostgreSQL · Google Cloud · Terraform
 
-## Elsewhere
+## En otros lados
 
-[smalti.sh](https://smalti.sh) · [X @SimonRiv145](https://x.com/SimonRiv145)
+[smalti.sh](https://smalti.sh/es) · [X @SimonRiv145](https://x.com/SimonRiv145)
 
 ---
 
-<sub>🇨🇴 Hablo español e inglés. Si usas Smalti y algo falla o se te ocurre una idea, abre un issue: lo leo.</sub>
+<sub>Hablo español e inglés. Si usas Smalti y algo falla o se te ocurre una idea, abre un issue: lo leo.</sub>
